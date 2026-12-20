@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Profile - Millah Hanifah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER: foto, nama, biodata, kategori -->
+    <header class="hero">
+      <figure class="photo">
+        <img src="img/photo diir.jpeg" alt="Foto diri">
+      </figure>
+
+      <div class="identity">
+        <h1>╰➤Millah Hanifah ₍ᐢ..ᐢ₎♡</h1>
+        <p class="role">Mahasiswa Teknik Informatika</p>
+        <dl class="biodata">
+          <dt>Tempat, tgl lahir </dt><dd>: Jakarta, 15 Juli 2008</dd>
+          <dt>Alamat </dt><dd>: Jl.Pekapuran Gg.smp taruna bhakti No.21, Depok, Jawa Barat 16453</dd>
+          <dt>Email</dt><dd><a href="mailto:millahanifah1509@email.com">: millahanifah1509@gmail.com</a></dd>
+          <dt>Telepon</dt><dd>: 0812 8977 6364</dd>
+        </dl>
+      </div>
+
+      <aside class="categories">
+        <h2>Kategori</h2>
+        <ul>
+          <li>Web Developer</li>
+          <li>Desain UI</li>
+          <li>Editor</li>
+          <li>Animator</li>
+        </ul>
+      </aside>
+    </header>
+
+    <!-- DESKRIPSI DIRI (2 paragraf) -->
+    <main>
+      <section class="about" aria-labelledby="tentang">
+        <h2 id="tentang">Tentang saya</h2>
+        <p>Perkenalkan, saya adalah seorang mahasiswa yang sedang menempuh pendidikan dibidang Teknik Informatika. Saya merupakan seseorang yang memiliki rasa penasaran yang tinggi. Saya senang mempelajari hal-hal baru serta berusaha memahami setiap pengalaman yang saya temui.</p>
+        <p>Di luar kegiatan perkuliahan, saya senang mengisi waktu luang dengan menggambar dan membuat animasi, selain itu saya juga suka memotret suatu momen dan juga bermain game. Kegiatan tersebut menjadi cara bagi saya untuk mengekspresikan kreativitas. Bagi saya, hobi juga menjadi sarana untuk mengembangkan kemampuan kreativitas diri.</p>
+      </section>
+
+      <!-- MULTIMEDIA: video, galeri foto, lampiran -->
+      <section class="media" aria-labelledby="multimedia">
+        <h2 id="multimedia" class="sr-only">Multimedia dan lampiran</h2>
+
+        <figure class="video-box">
+          <video controls preload="metadata" poster="video/video tentang diri.mp4">
+            <source src="video/video tentang diri.mp4" type="video/mp4">
+          </video>
+          <figcaption>Video Tentang Diri Saya</figcaption>
+        </figure>
+
+        <div class="gallery" role="group" aria-label="Koleksi foto">
+          <figure><img src="img/logo.jpeg" alt="Koleksi foto 1"></figure>
+          <figure><img src="img/pemandangan.jpeg" alt="Koleksi foto 2"></figure>
+          <figure><img src="img/laptop.jpeg" alt="Koleksi foto 3"></figure>
+          <figure><img src="img/ml.jpeg" alt="Koleksi foto 4"></figure>
+        </div>
+
+        <aside class="attachments">
+          <h3>Lampiran</h3>
+          <ul>
+            <li><a href="pdf/Portofolio.pdf" download>Portofolio (PDF)</a></li>
+            <li><a href="pdf/Sertivikat.pdf" download>Sertifikat (PDF)</a></li>
+            <li><a href="pdf/traskrip nilai.pdf" download>Transkrip nilai (PDF)</a></li>
+          </ul>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Millah Hanifah</p>
+    </footer>
+  </div>
+</body>
+</html>
